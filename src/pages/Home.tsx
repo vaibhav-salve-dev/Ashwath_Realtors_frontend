@@ -7,6 +7,7 @@ import ProjectsSection from './Home/ProjectsSection';
 import FlatsSection from './Home/FlatsSection';
 import ContactSection from './Home/ContactSection';
 import ConstructionEstimator from '../components/ConstructionEstimator';
+import OfficeLocation from '../components/OfficeLocation';
 import Footer from '../components/Footer';
 import FloatingContactWidget from '../components/FloatingContactWidget';
 import { BACKEND_URL } from '../utils/helpers';
@@ -277,6 +278,7 @@ const Home = () => {
       <FlatsSection />
       <ConstructionEstimator />
       <ContactSection />
+      <OfficeLocation />
       <Footer />
       <FloatingContactWidget phone={company.phone} />
     </div>
