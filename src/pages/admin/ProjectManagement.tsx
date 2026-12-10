@@ -13,6 +13,7 @@ const ProjectManagement = () => {
   const initialFormData = {
     id: "",
     title: "",
+    location: "",
     category: "residential",
     status: "in-progress",
     image: "",
@@ -57,6 +58,7 @@ const ProjectManagement = () => {
     setFormData({
       id: project._id,
       title: project.title,
+      location: project.location,
       category: project.category,
       status: project.status,
       image: project.image,
@@ -80,6 +82,7 @@ const ProjectManagement = () => {
     try {
       const form = new FormData();
       form.append("Title", formData.title);
+      form.append("Location", formData.location);
       form.append("Category", formData.category);
       form.append("Status", formData.status);
       form.append("Year", formData.year);
@@ -291,6 +294,19 @@ const ProjectManagement = () => {
                   onChange={handleChange}
                   className="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400 text-sm"
                   placeholder="e.g. Green Valley Residency"
+                />
+              </div>
+
+              <div>
+                <label className="block font-bold text-slate-300 uppercase mb-1">Project Location *</label>
+                <input
+                  type="text"
+                  name="location"
+                  required
+                  value={formData.location}
+                  onChange={handleChange}
+                  className="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400 text-sm"
+                  placeholder="e.g. Andheri East, Mumbai"
                 />
               </div>
 

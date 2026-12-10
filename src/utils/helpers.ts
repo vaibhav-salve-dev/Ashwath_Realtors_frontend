@@ -87,7 +87,7 @@ export const normalizeProject = (p: any) => {
     description: p.Description || p.description || 'Modern construction project built with uncompromising quality and sustainable materials.',
     year: p.Year || p.year || new Date().getFullYear(),
     duration: p.Duration || p.duration || '12-18 months',
-    location: matched.location,
+    location: p.Location || p.location || matched.location,
     detail: matched.detail,
   };
 };
